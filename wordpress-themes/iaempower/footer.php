@@ -54,7 +54,12 @@
 				<?php endif; ?>
 			</div>
 			<div class="footer-meta">
-				<span>© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?> · <?php echo esc_html( iaempower_mod( 'contact_address' ) ); ?> · <a href="<?php echo esc_url( iaempower_anchor_url( '#contacto' ) ); ?>" id="footer_credit_text" class="footer-credit-link"><?php echo esc_html( iaempower_mod( 'footer_credit_text' ) ); ?></a></span>
+				<?php $iaempower_copyright = trim( iaempower_mod( 'footer_copyright_text' ) ); ?>
+				<?php if ( $iaempower_copyright !== '' ) : ?>
+					<span>© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php echo esc_html( $iaempower_copyright ); ?></span>
+				<?php else : ?>
+					<span>© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?> · <?php echo esc_html( iaempower_mod( 'contact_address' ) ); ?> · <a href="<?php echo esc_url( iaempower_anchor_url( '#contacto' ) ); ?>" id="footer_credit_text" class="footer-credit-link"><?php echo esc_html( iaempower_mod( 'footer_credit_text' ) ); ?></a></span>
+				<?php endif; ?>
 				<ul class="footer-legal-links">
 					<li><a href="<?php echo esc_url( iaempower_mod( 'legal_url_aviso' ) ); ?>">Aviso legal</a></li>
 					<li><a href="<?php echo esc_url( iaempower_mod( 'legal_url_privacidad' ) ); ?>">Política de privacidad</a></li>

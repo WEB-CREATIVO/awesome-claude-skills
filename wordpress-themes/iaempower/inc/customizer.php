@@ -226,6 +226,7 @@ function iaempower_customizer_fields() {
 				'contact_label_hours'   => array( 'label' => 'Etiqueta "Horario"', 'type' => 'text', 'default' => 'Horario' ),
 				'footer_legal_text'     => array( 'label' => 'Pie de página — aviso legal (ya no se muestra; los enlaces reales están más abajo, en "Páginas legales")', 'type' => 'text', 'default' => 'Aviso legal · Política de privacidad · Cookies' ),
 				'footer_credit_text'    => array( 'label' => 'Pie de página — crédito de diseño (enlaza a Contacto)', 'type' => 'text', 'default' => 'Diseñado por IAEmpower Agency' ),
+				'footer_copyright_text' => array( 'label' => 'Pie de página — texto del copyright (va tras "© año"; sustituye al nombre, la dirección y el crédito de diseño; déjalo vacío para volver a mostrarlos)', 'type' => 'text', 'default' => 'MELGAREJO MORALES, LUIS PABLO - IAEMPOWER · Urb La Cerca 29, Bajo C, 28400 Collado Villalba, Madrid, España', 'no_partial' => true ),
 			),
 		),
 		'iaempower_legal' => array(

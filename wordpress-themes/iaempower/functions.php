@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'IAEMPOWER_VERSION', '1.13.0' );
+define( 'IAEMPOWER_VERSION', '1.13.1' );
 
 require get_template_directory() . '/inc/cpts.php';
 require get_template_directory() . '/inc/customizer.php';

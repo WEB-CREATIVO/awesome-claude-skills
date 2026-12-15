@@ -1,5 +1,8 @@
 # Changelog — Tema IAEMPOWER
 
+## 1.13.1
+- Nuevo: campo "Texto del copyright" en Personalizar → Contacto — etiquetas y pie de página. Lo que se escriba ahí sustituye en el pie al nombre del sitio, la dirección y el crédito de diseño (va tras "© año"). Viene relleno con el titular y la dirección fiscal; si se deja vacío, el pie vuelve al formato anterior. No cambia el nombre del sitio, el título SEO, el schema ni la dirección de la sección Contacto.
+
 ## 1.13.0
 - Nuevo: el menú principal se gestiona desde Apariencia → Menús. Al instalar esta versión se crea automáticamente "Menú principal" con exactamente los mismos enlaces que antes (Servicios, Casos, Equipo, Precios, Recursos, Blog), así que la web se ve igual y añadir una página es solo arrastrarla al menú.
 - Nuevo: el menú móvil usa ese mismo menú (más el enlace Contacto), en vez de una lista fija que nunca mostraba las páginas añadidas. Su altura máxima se adapta a la pantalla para que no se corte con más enlaces.
