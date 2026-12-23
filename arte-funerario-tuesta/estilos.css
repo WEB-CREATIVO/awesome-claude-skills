@@ -35,6 +35,8 @@ section{padding:88px 0}
 .card{background:#fff;border:1px solid var(--borde);padding:28px;display:flex;flex-direction:column;gap:12px}
 .card a{margin-top:auto;font-weight:600;text-decoration:none}
 .foto{display:none;aspect-ratio:4/3;margin:-28px -28px 8px;background:center/cover}.foto.con-foto{display:block}
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}.galeria img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.galeria+*{margin:0}#trabajos{padding-top:0}
 .dos{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 form{display:flex;flex-direction:column;gap:16px}
 label{display:flex;flex-direction:column;gap:4px;font-size:.9rem;font-weight:600}
@@ -64,6 +66,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}foo
  .hero .w,.dos{grid-template-columns:1fr;gap:40px}
  .estela{max-width:260px;width:100%;justify-self:center}
  .rejilla,.pasos{grid-template-columns:1fr 1fr}
+ .galeria{grid-template-columns:1fr 1fr}
  section{padding:60px 0}
  body{padding-bottom:56px}
  .movil{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:6}

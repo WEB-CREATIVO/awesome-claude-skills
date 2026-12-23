@@ -8,3 +8,6 @@
 - Validar teléfono, correo, dirección y textos con el cliente.
 - Las páginas legales enlazan a las URL actuales (`/aviso-legal`, `/politica-de-privacidad`): si se sustituye el sitio, hay que conservarlas. Revisar el NIF y la política de cookies.
 - Comprobar las URL antiguas (`/servicios`, `/contacto`) y redirigirlas.
+
+## Fotografías
+No se guardan en este repositorio (es público y muestran nombres de fallecidos). Coloque `portada.jpg`, las de cada servicio y `galeria-01.jpg`, `galeria-02.jpg`… en `img/` y ejecute `python3 build.py`. Antes de publicarlas, confirme que el cliente tiene permiso de las familias.

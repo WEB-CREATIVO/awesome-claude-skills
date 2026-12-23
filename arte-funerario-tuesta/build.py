@@ -26,6 +26,12 @@ cards="".join(f'''<article class="card" id="{i}"><div class="foto" data-foto="im
 <h3>{t}</h3><p>{d}</p><a href="{wa('Hola, quería información sobre: '+t)}">Consultar<span class="sr"> sobre {t}</span> →</a></article>''' for i,t,d in SERV)
 faq="".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in FAQ)
 opts="".join(f"<option>{t}</option>" for _,t,_ in SERV)
+fotos=sorted(pathlib.Path(__file__).parent.glob("img/galeria-*.jpg"))
+galeria=nav_g=""
+if fotos:
+    nav_g='<a href="#trabajos">Trabajos</a>'
+    galeria='<section id="trabajos"><div class="w"><h2>Trabajos realizados</h2><p class="sub">Pulse una fotografía para verla ampliada.</p><div class="galeria">'+"".join(
+      f'<a href="img/{f.name}"><img src="img/{f.name}" alt="Trabajo en piedra funeraria, fotografía {n}" loading="lazy"></a>' for n,f in enumerate(fotos,1))+'</div></div></section>'
 html=f'''<!doctype html>
 <html lang="es">
 <head>
@@ -45,7 +51,7 @@ html=f'''<!doctype html>
 <a class="salto" href="#contenido">Saltar al contenido</a>
 <header class="cab"><div class="w">
  <a class="marca" href="#"><small>Marmolista</small>José Tuesta</a>
- <nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#inscripcion">Su inscripción</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Contacto</a></nav>
+ <nav aria-label="Principal"><a href="#servicios">Servicios</a>{nav_g}<a href="#inscripcion">Su inscripción</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Contacto</a></nav>
  <a class="btn" href="tel:{TEL}">{TEL_V}</a>
 </div></header>
 <main id="contenido">
@@ -64,6 +70,7 @@ html=f'''<!doctype html>
  <div class="rejilla">{cards}</div>
 </div></section>
 
+{galeria}
 <section id="inscripcion" class="oscuro"><div class="w dos">
  <div>
   <h2>Pruebe su inscripción</h2>
